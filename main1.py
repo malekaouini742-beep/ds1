@@ -5,7 +5,7 @@ taches = []
 def afficher_menu():
     print()
     print("=== GESTION DES TÂCHES ===")
-    print("1. Ajouter une tâche   2. Afficher   3. Rechercher  5.modifier   6. Supprimer0. Quitter")
+    print("1. Ajouter une tâche   2. Afficher   3. Rechercher  5.modifier   6. Supprimer 0. Quitter")
 def chercher_par_numero():
     saisie = input("Numéro de la tâche : ").strip()
     for tache in taches:
