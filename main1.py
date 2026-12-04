@@ -67,6 +67,10 @@ def main():
             afficher_taches()
         elif choix == "3":
             rechercher_tache()
+         elif choix == "5":
+            modifier()
+        elif choix == "6":
+             supprimer()
         elif choix == "0":
             print("Au revoir !")
         else:
