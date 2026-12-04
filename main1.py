@@ -5,8 +5,14 @@ taches = []
 def afficher_menu():
     print()
     print("=== GESTION DES TÂCHES ===")
-    print("1. Ajouter une tâche   2. Afficher   3. Rechercher   0. Quitter")
-
+    print("1. Ajouter une tâche   2. Afficher   3. Rechercher  5.modifier   0. Quitter")
+def chercher_par_numero():
+    saisie = input("Numéro de la tâche : ").strip()
+    for tache in taches:
+        if str(tache["numero"]) == saisie:
+            return tache
+    print("Aucune tâche avec ce numéro.")
+    return None
 
 def ajouter_tache():
     titre = input("Titre de la tâche : ").strip()
@@ -24,6 +30,16 @@ def afficher_taches():
         return
     for tache in taches:
         print(f"{tache['numero']}. {tache['titre']}")
+
+def modifier():
+    tache = chercher_par_numero()
+    if tache:
+        titre = input("Nouveau titre : ").strip()
+        if titre:
+            tache["titre"] = titre
+            print("Tâche modifiée.")
+        else:
+            print("Le titre ne doit pas être vide.")
 
 
 def rechercher_tache():
